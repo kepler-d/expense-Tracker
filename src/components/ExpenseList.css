@@ -1,0 +1,13 @@
+.expense-list {
+  width: 800px;
+  margin: 40px auto;
+}
+
+.expense-list h2 {
+  margin-bottom: 20px;
+}
+.empty-message {
+    text-align: center;
+    color: gray;
+    padding: 20px;
+}

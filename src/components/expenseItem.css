@@ -1,0 +1,49 @@
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px;
+  margin-bottom: 15px;
+
+  background: white;
+  border-radius: 10px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.expense-details h3 {
+  margin-bottom: 8px;
+}
+
+.expense-details p {
+  color: #666;
+  margin: 3px 0;
+}
+
+.expense-actions {
+  text-align: right;
+}
+
+.expense-actions h2 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.edit-btn {
+  background: #22c55e;
+}
+
+.delete-btn {
+  background: #ef4444;
+}
